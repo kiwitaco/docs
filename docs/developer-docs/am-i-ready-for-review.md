@@ -16,7 +16,7 @@ Tips for testing:
 
 # Requesting a Review
 
-Before you request a review on your set, it must be clear of bad practices. In particular, you must use [AutoCR](https://authorblues.github.io/retroachievements/AutoCR/) and go through every issue it flags. As with any automatic feedback tool, it is not perfect, and flags can sometimes be ignored. It is still invaluable to identify issues with your set, especially while you are still learning. In your Ready for Review post on #jr-devs-request, you must:
+Before you request a review on your set, it must be clear of bad practices. In particular, you must use [AutoCR](https://retroachievements.github.io/AutoCR/) and go through every issue it flags. As with any automatic feedback tool, it is not perfect, and flags can sometimes be ignored. It is still invaluable to identify issues with your set, especially while you are still learning. In your Ready for Review post on #jr-devs-request, you must:
 
 - Have an approved Set Plan for at least 7 days
 - Explain your testing process
@@ -63,12 +63,12 @@ Are grammar and capitalization not your strong suit? Having trouble coming up wi
 ## Achievements have unique badges
 
 - Badges cannot be temporary before getting into the backlog
-- [The use of image generators is prohibited](https://docs.retroachievements.org/guidelines/content/badge-and-icon-guidelines.html#ai-generated-art-policy)
+- [The use of image generators is prohibited](/guidelines/content/badge-and-icon-guidelines#ai-generated-art-policy)
 
 ## The set has an appropriate Rich Presence
 
 - Read the [Rich Presence ](/developer-docs/rich-presence) document to learn more.
-- [Condition Syntax](/developer-docs/condition-syntax.html) will also be of help.
+- [Condition Syntax](/developer-docs/condition-syntax) will also be of help.
 - It's a good opportunity to learn to use macros and conditionals.
 
 ## Achievements are ordered logically
@@ -77,7 +77,7 @@ Are grammar and capitalization not your strong suit? Having trouble coming up wi
 - This is an important part of set presentation. Grouping things up thematically or chronologically makes it much more readable for players.
 - Having achievements in the desired order also helps reviewers look through your achievements more quickly, and also helps us better see the strengths of your set design.
 
-## Progression achievements and Win Conditions are properly idenfitied
+## Progression achievements and Win Conditions are properly identified
 
 - Achievements for beating a game are marked as Win Condition.
 - Achievements that must be earned before earning any Win Condition are marked as Progression

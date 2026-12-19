@@ -245,7 +245,7 @@ An English release is considered a game released in English in US, Canada, UK, o
 ![DQ013](/devquest-013.png)
 
 **Type**: Revision, Maintenance  
-**Goal**: Add achievements to complete three sets that were missing significant game content 
+**Goal**: Add achievements to complete three sets that were missing significant game content  
 **Repeatable**: Yes (Up to 3 times)
 
 1. Choose from a provided list or grab one from a hub, just make sure you let us know when you start so we can mark it!
@@ -258,7 +258,7 @@ An English release is considered a game released in English in US, Canada, UK, o
 ![DQ014](/devquest-014.png)
 
 **Type**: Maintenance  
-**Goal**: Create leaderboards for 10 games that currently are lacking them
+**Goal**: Create leaderboards for 10 games that currently are lacking them  
 **Repeatable**: No
 
 1. Cover different game modes/difficulties when applicable.
@@ -310,7 +310,7 @@ Each system ID will have an achievement associated with it. Newly supported syst
 ![DQ017](/devquest-017.png) ![DQ017](/devquest-017-2.png)
 
 **Type**: Set Creation  
-**Goal**: Publish 2 Sets for 2 different sports games, 1 must be a physical sport
+**Goal**: Publish 2 Sets for 2 different sports games, 1 must be a physical sport  
 **Repeatable**: Yes (Up to 2 times)
 
 1. That means both sets must be DIFFERENT SPORTS. You cannot do two baseball games, or two soccer games. The sequel requires all 4 sports to be different.
@@ -425,15 +425,15 @@ Each system ID will have an achievement associated with it. Newly supported syst
 ![DQ023](/devquest-023.png)
 
 **Type**: Set Creation  
-**Goal**: Develop a set from the request list of a randomly chosen active user!
+**Goal**: Develop a set from the request list of a randomly chosen active user!  
 **Repeatable**: No
 
 1. Games chosen should have a decent amount of content. Small games like short hacks, homebrews, and demos may be rejected at the discretion of the DevQuest Team. If in doubt, contact the DevQuest team and ask.
 2. You may respin one time. Respins cannot occur until three months have passed since a wheel spin.
 3. Tasks are available to restore your respin. See the [Wheel Spin DevQuest Rules](#wheel-spin-devquest-rules) for more details.
-4. List of elligible users and their current request lists will be pulled periodically.
+4. List of eligible users and their current request lists will be pulled periodically.
 5. A snapshot of the spun user's most recently recorded request list will be made at the time of random selection. Game selections will be validated against this list only.
-   - You can see this list on the `Quest23: Elligible Games Lists` sheet within the DevQuest Sheets document.
+   - You can see this list on the `Quest23: Eligible Games Lists` sheet within the DevQuest Sheets document.
 6. You may swap lists with other participants. All participants must confirm the swap before it is performed. Muti-way swaps (three or more developers) are allowed. Swapping will reset your three-month respin timer.
 
 ### 024 [She's Got This!](https://retroachievements.org/event/186-devquest-024-shes-got-this)
@@ -458,8 +458,20 @@ Each system ID will have an achievement associated with it. Newly supported syst
    - When in doubt, please reach out to the DevQuest team.
 6. Each point of credit (equivalent to one set) must have a different female character as the protagonist (or different ensemble of female characters)
 
+### 025 [Year We Go!](https://retroachievements.org/event/227-devquest-025-year-we-go)
+
+![DQ025](/devquest-025.png)
+
+**Type**: Set Creation  
+**Goal**: Develop a base set for a retail game whose earliest release on the set's system matches a year randomly assigned to you  
+**Repeatable**: No
+
+1. Assigned year must match the earliest release date regardless of region for the game on the set's specific system.
+2. Hacks, homebrews, demos, prototypes, unlicensed, and aftermarket games are not allowed. This also means that homebrew systems such as Arduboy and WASM-4 are not allowed.
+3. You receive one respin token for free. See the Wheel Spin Rules for more details.
+
 ## Wheel Spin DevQuest Rules
-[DQ6](#_006-the-unwanted), [DQ19](#_019-wheel-of-genres) and [DQ23](#_023-well-of-wishes) use wheels to give random goals. You are allowed to spin again to change your random goal **three months** after spinning. The first and second spins for each quest are free. If you want to keep on spinning, you will need to earn a new respin token by doing one of the following tasks:
+[DQ6](#_006-the-unwanted), [DQ19](#_019-wheel-of-genres), [DQ23](#_023-well-of-wishes), and [DQ25](#_025-year-we-go) use wheels to give random goals. You are allowed to spin again to change your random goal **three months** after spinning. The first and second spins for each quest are free. If you want to keep on spinning, you will need to earn a new respin token by doing one of the following tasks:
 - Resolve (Not close) 10 tickets from inactive devs (can be used towards [DQ1](#_001-ticket-massacre) Ticket Massacre)
 - Earn [DQ3](#_003-singles-in-your-area) Singles in Your Area
 - Update 10 achievements towards [DQ5](#_005-trigger-happy) Trigger Happy
